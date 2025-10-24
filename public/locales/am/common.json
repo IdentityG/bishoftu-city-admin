@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "መነሻ",
+    "about": "ስለ እኛ",
+    "services": "አገልግሎቶች",
+    "news": "ዜና እና ዝግጅቶች",
+    "departments": "መምሪያዎች",
+    "engagement": "የዜጎች ተሳትፎ",
+    "resources": "ግብዓቶች",
+    "contact": "አግኙን"
+  },
+  "hero": {
+    "title": "እንኳን ወደ ቢሾፍቱ ከተማ በደህና መጡ",
+    "subtitle": "ብልህ እና ዘላቂ ወደፊት አብረን እንገንባ",
+    "cta": "አገልግሎቶችን ያስሱ",
+    "learnMore": "ተጨማሪ ይወቁ"
+  },
+  "quickLinks": {
+    "title": "ፈጣን መዳረሻ",
+    "payBills": "ክፍያ ይክፈሉ",
+    "reportIssue": "ችግር ያሳውቁ",
+    "applyPermit": "ፈቃድ ያመልክቱ",
+    "findServices": "አገልግሎት ፈልጉ"
+  },
+  "footer": {
+    "about": "ስለ ቢሾፍቱ",
+    "aboutText": "የቢሾፍቱ ከተማ አስተዳደር ለዜጎቻችን ምርጥ አገልግሎት ለመስጠት እና የተሳካ ማህበረሰብ ለመገንባት ቁርጠኛ ነው።",
+    "quickLinks": "ፈጣን አገናኞች",
+    "services": "አገልግሎቶች",
+    "contact": "የመገኛ አድራሻ",
+    "followUs": "ይከተሉን",
+    "copyright": "© 2024 የቢሾፍቱ ከተማ አስተዳደር። ሁሉም መብቶች የተጠበቁ ናቸው።",
+    "privacy": "የግላዊነት ፖሊሲ",
+    "terms": "የአገልግሎት ውል"
+  },
+  "common": {
+    "readMore": "ተጨማሪ ያንብቡ",
+    "viewAll": "ሁሉንም ይመልከቱ",
+    "submit": "ይላኩ",
+    "cancel": "ይቅር",
+    "search": "ፈልግ",
+    "loading": "በመጫን ላይ...",
+    "error": "ስህተት ተከስቷል",
+    "success": "ተሳክቷል",
+    "close": "ዝጋ",
+    "language": "ቋንቋ",
+    "download": "አውርድ"
+  }
+}

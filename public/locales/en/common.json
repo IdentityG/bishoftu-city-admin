@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "news": "News & Events",
+    "departments": "Departments",
+    "engagement": "Citizen Engagement",
+    "resources": "Resources",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "title": "Welcome to Bishoftu City",
+    "subtitle": "Building a Smart, Sustainable Future Together",
+    "cta": "Explore Services",
+    "learnMore": "Learn More"
+  },
+  "quickLinks": {
+    "title": "Quick Access",
+    "payBills": "Pay Bills",
+    "reportIssue": "Report Issue",
+    "applyPermit": "Apply for Permit",
+    "findServices": "Find Services"
+  },
+  "footer": {
+    "about": "About Bishoftu",
+    "aboutText": "Bishoftu City Administration is committed to providing excellent services to our citizens and building a prosperous community.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact Info",
+    "followUs": "Follow Us",
+    "copyright": "© 2024 Bishoftu City Administration. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "common": {
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "close": "Close",
+    "language": "Language",
+    "download": "Download"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "Fuula Jalqabaa",
+    "about": "Waa'ee Keenya",
+    "services": "Tajaajilota",
+    "news": "Oduu fi Taateewwan",
+    "departments": "Dameelee",
+    "engagement": "Hirmaannaa Lammiilee",
+    "resources": "Qabeenya",
+    "contact": "Nu Quunnamaa"
+  },
+  "hero": {
+    "title": "Baga Gara Magaalaa Bishooftuutti Dhuftan",
+    "subtitle": "Egeree Ogummaa fi Itti Fufiinsa Qabu Waliin Haa Ijaarnuu",
+    "cta": "Tajaajilota Qoratu",
+    "learnMore": "Dabalataan Baraa"
+  },
+  "quickLinks": {
+    "title": "Dhaqqabummaa Saffisaa",
+    "payBills": "Kaffaltii Kaffalaa",
+    "reportIssue": "Rakkoo Gabaasaa",
+    "applyPermit": "Heyyama Gaafadhaa",
+    "findServices": "Tajaajila Barbaadaa"
+  },
+  "footer": {
+    "about": "Waa'ee Bishooftu",
+    "aboutText": "Bulchiinsi Magaalaa Bishooftuun lammiilee keenyaaf tajaajila gaarii kennuu fi hawaasa milkaa'aa ijaaruuf of-kenneera.",
+    "quickLinks": "Geessituu Saffisaa",
+    "services": "Tajaajilota",
+    "contact": "Odeeffannoo Quunnamtii",
+    "followUs": "Nu Hordofaa",
+    "copyright": "© 2024 Bulchiinsi Magaalaa Bishooftu. Mirgi hundinuu ni eegama.",
+    "privacy": "Imaammata Iccitii",
+    "terms": "Dubbii Tajaajilaa"
+  },
+  "common": {
+    "readMore": "Dabalataan Dubbisaa",
+    "viewAll": "Hunda Ilaalaa",
+    "submit": "Ergaa",
+    "cancel": "Haquu",
+    "search": "Barbaadi",
+    "loading": "Fe'amaa jira...",
+    "error": "Dogongorri uumameera",
+    "success": "Milkaa'eera",
+    "close": "Cufi",
+    "language": "Afaan",
+    "download": "Bu'uuri"
+  }
+}
